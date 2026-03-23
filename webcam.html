@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <video id="webcam" autoplay></video><br>
+    <button id="aud">audio</button>
+    <button id="vid">video</button>
+    <script>
+        const videoElement= document.getElementById('webcam');
+        const audi=document.getElementById("aud").onclick=navigator.mediaDevices.getUserMedia({video:true,audio:false}).then(ok=>
+        videoElement.srcObject=ok)
+    </script>
+</body>
+</html>
